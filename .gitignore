@@ -1,0 +1,16 @@
+AT2410/toolkit/2.隔空串口烧录上位机/AT_Download_Tool/logs/
+AT2410/toolkit/2.隔空串口烧录上位机/AT_Download_Tool/productln/dldcfg.json
+AT2410/toolkit/2.隔空串口烧录上位机/AT_Download_Tool/productln/atdownloadtool.lock/symlink
+AT2410/toolkit/5.隔空串口抓数工具/*.gif
+AT2410/toolkit/5.隔空串口抓数工具/*.log
+AT2410/source/Output/*.*
+AT2410/source/Project/MDK-ARM(AC6)/IFAT2410_RADAR.uvguix.*
+AT2410/source/workspace/AT2410_RADAR.uvmpw.uvgui*
+AT6010/toolkit/2.隔空串口烧录上位机/AT_Download_Tool/logs/
+AT6010/toolkit/2.隔空串口烧录上位机/AT_Download_Tool/productln/dldcfg.json
+AT6010/toolkit/2.隔空串口烧录上位机/AT_Download_Tool/productln/atdownloadtool.lock/symlink
+AT6010/toolkit/5.隔空串口抓数工具/*.gif
+AT6010/toolkit/5.隔空串口抓数工具/*.log
+AT6010/source/Output/*.*
+AT6010/source/Project/MDK-ARM(AC6)/IFAT6010_RADAR.uvguix.*
+AT6010/source/workspace/AT6010_RADAR.uvmpw.uvgui*

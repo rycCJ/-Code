@@ -1,0 +1,22 @@
+测试工程：examples\drivers\spi\spi_fullduplex_dma
+
+PM0 ->SPI_CLK
+PM1 ->SPI_CSN
+PM2 ->SPI_MOSI
+PM3 ->SPI_MISO
+
+A主B从，每次传输2KB(DMA每次最大传输2KB，建议读取时按2KB拆分)，每传输2KB大约需要634uS；
+
+主机配置：
+clk_pol = SPI_CLK_POL_HIGH;
+clk_pha = SPI_CLK_PHA_2EDGE;
+从机配置：
+clk_pol = SPI_CLK_POL_HIGH;
+clk_pha = SPI_CLK_PHA_1EDGE;
+
+主从机差一个时钟边沿，用于补偿传输延迟，数据传输完全正确。
+
+注意：
+AT2410的SPI主机时在52Mbps时字节之间CS会自动拉高，飞线的传输延时已无法通过调节边沿来补偿；
+从机52Mbps可以向下兼容主机的26Mbps;
+从主机看，26Mbps传输速率下，字节间可以背对背传输，整体效率应该优于52Mbps.

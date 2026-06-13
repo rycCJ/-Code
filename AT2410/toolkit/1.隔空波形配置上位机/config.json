@@ -1,0 +1,167 @@
+{
+    "RADAR_PRF_CHIRP_0": {
+        ".chirp_num": 64,
+        ".idle_time": 36010,
+        ".rise_step_freq_khz": 1500,
+        ".rise_step_num": 1100,
+        ".rise_step_time": 1,
+        ".start_freq_mhz": 23200
+    },
+    "RADAR_PRF_CHIRP_1": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_CHIRP_2": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_CHIRP_3": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_CHIRP_4": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_CHIRP_5": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_CHIRP_6": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_CHIRP_7": {
+        ".chirp_num": 0,
+        ".idle_time": 0,
+        ".rise_step_freq_khz": 0,
+        ".rise_step_num": 0,
+        ".rise_step_time": 0,
+        ".start_freq_mhz": 0
+    },
+    "RADAR_PRF_FILTER": {
+        ".chirp_size": 128,
+        ".filter_delay": 250,
+        ".rate": "RADAR_ADC_RATE_10P4M",
+        ".sample_delay": 1
+    },
+    "RADAR_PRF_FRAME": {
+        ".interval_us": 24000,
+        ".num_subfrm": 1,
+        ".repeat_times": 65536,
+        ".subfrm_id": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+        }
+    },
+    "RADAR_PRF_RFE_HPF1": {
+        ".corner_freq": "HPF_CORNER_FREQ_175kHz",
+        ".gain": "HPF1_GAIN_MAX_MINUS_4dB"
+    },
+    "RADAR_PRF_RFE_HPF2": {
+        ".corner_freq": "HPF_CORNER_FREQ_175kHz",
+        ".gain": "HPF2_GAIN_9dB"
+    },
+    "RADAR_PRF_RFE_LPF": {
+        ".corner_freq": "LPF_CORNER_FREQ_2MHz",
+        ".gain": "LPF_GAIN_9dB"
+    },
+    "RADAR_PRF_RFE_RX_NUM": "RADAR_RX_NUM_2",
+    "RADAR_PRF_SUBFRM_0": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 1,
+        ".subfrm_delay_us": 100,
+        ".tx_end_id": 2,
+        ".tx_start_id": 2
+    },
+    "RADAR_PRF_SUBFRM_1": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_SUBFRM_2": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_SUBFRM_3": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_SUBFRM_4": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_SUBFRM_5": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_SUBFRM_6": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_SUBFRM_7": {
+        ".chirp_end_id": 0,
+        ".chirp_start_id": 0,
+        ".repeat_times": 0,
+        ".subfrm_delay_us": 0,
+        ".tx_end_id": 0,
+        ".tx_start_id": 0
+    },
+    "RADAR_PRF_TX_GAIN": "TX_GAIN_MAX_MINUS_3dB",
+    "filePath": "C:/Users/46957/Desktop/cfg_radar_profile.h",
+    "profile_selection": "AT2410"
+}
